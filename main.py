@@ -157,7 +157,7 @@ def Comparar():
     if txt_ori == txt_descomp:
         print("O conteúdo descompactado é idêntico ao original!\n")
     else:
-        print("ERRO: Os conteúdos são diferentes!\n")
+        print("Os conteúdos são diferentes!\n")
 
     if bytes_ori > 0:
         bytes_eco = ((bytes_ori - bytes_comp) / bytes_ori) * 100
